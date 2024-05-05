@@ -1,6 +1,4 @@
-Welcome to the Korean-Soapopera wiki!
-For the first week plan is writing a proposal of my project planing for myself that what scope of work that I need to work on in the second week.
+**Welcome to the Korean-Soapopera wiki!**
+[Project Proposal](https://docs.google.com/document/d/1t5WXxLB_WXy8AcOeNuzp9gvMtbvNsFzG3P6L7bg06M4/edit#heading=h.brkgjcw3i7fl)
 
-For the second week plan is coding all the program by following the proposal.
 
-For the third week plan is checking and fixing all the errors that might occur. 
