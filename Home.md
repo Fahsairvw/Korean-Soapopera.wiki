@@ -7,3 +7,5 @@ Here are the link to assess other pages.
 [Development plan](https://github.com/Fahsairvw/Korean-Soapopera/wiki/Development-Plan)
 
 [UML class diagram](https://github.com/Fahsairvw/Korean-Soapopera/wiki/UML)
+
+[Sequence diagram](https://github.com/Fahsairvw/Korean-Soapopera/wiki/Sequence-Diagram)
