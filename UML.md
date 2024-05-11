@@ -1,1 +1,1 @@
-![](screen%20shot/uml.png)
+![](screen shot/uml.png)
